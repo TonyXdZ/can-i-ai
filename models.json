@@ -82,6 +82,11 @@
       "repo_id": "Qwen/Qwen3-1.7B"
     },
     {
+      "name": "Aion 1.0 2.3B",
+      "params_b": 2.3,
+      "repo_id": "microsoft/Aion-1.0-Instruct-2.3B"
+    },
+    {
       "name": "Qwen3.5 2B",
       "params_b": 2.3,
       "repo_id": "Qwen/Qwen3.5-2B"
@@ -227,11 +232,6 @@
       "repo_id": "deepseek-ai/deepseek-coder-6.7b-instruct"
     },
     {
-      "name": "maira 2",
-      "params_b": 6.9,
-      "repo_id": "microsoft/maira-2"
-    },
-    {
       "name": "deepseek llm 7b base",
       "params_b": 7.0,
       "repo_id": "deepseek-ai/deepseek-llm-7b-base"
@@ -292,11 +292,6 @@
       "repo_id": "Qwen/Qwen3-8B-Base"
     },
     {
-      "name": "gemma 7b",
-      "params_b": 8.5,
-      "repo_id": "google/gemma-7b"
-    },
-    {
       "name": "Ministral 3 8B 2512",
       "params_b": 8.9,
       "repo_id": "mistralai/Ministral-3-8B-Instruct-2512"
@@ -325,6 +320,11 @@
       "name": "gemma 3 12b",
       "params_b": 12.2,
       "repo_id": "google/gemma-3-12b-it"
+    },
+    {
+      "name": "gemma 3 12b pt",
+      "params_b": 12.2,
+      "repo_id": "google/gemma-3-12b-pt"
     },
     {
       "name": "Llama 2 13b hf",
@@ -390,6 +390,11 @@
       "name": "Mistral Small 24B 2501",
       "params_b": 23.6,
       "repo_id": "mistralai/Mistral-Small-24B-Instruct-2501"
+    },
+    {
+      "name": "Devstral Small 2 24B 2512",
+      "params_b": 24.0,
+      "repo_id": "mistralai/Devstral-Small-2-24B-Instruct-2512"
     },
     {
       "name": "Magistral Small 2509",
@@ -492,11 +497,6 @@
       "repo_id": "Qwen/Qwen3.6-35B-A3B"
     },
     {
-      "name": "Phi 3.5 MoE",
-      "params_b": 41.9,
-      "repo_id": "microsoft/Phi-3.5-MoE-instruct"
-    },
-    {
       "name": "Mixtral 8x7B",
       "params_b": 46.7,
       "repo_id": "mistralai/Mixtral-8x7B-Instruct-v0.1"
@@ -530,6 +530,11 @@
       "name": "Qwen3 Coder Next",
       "params_b": 79.7,
       "repo_id": "Qwen/Qwen3-Coder-Next"
+    },
+    {
+      "name": "NemoChonk Nano 95B A7B Preview",
+      "params_b": 95.0,
+      "repo_id": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
     },
     {
       "name": "Llama 4 Scout 17B 16E",
