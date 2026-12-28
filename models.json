@@ -102,11 +102,6 @@
       "repo_id": "google/gemma-2-2b-it"
     },
     {
-      "name": "flan t5 xl",
-      "params_b": 2.8,
-      "repo_id": "google/flan-t5-xl"
-    },
-    {
       "name": "phi 2",
       "params_b": 2.8,
       "repo_id": "microsoft/phi-2"
@@ -135,6 +130,11 @@
       "name": "Ministral 3 3B 2512 BF16",
       "params_b": 3.8,
       "repo_id": "mistralai/Ministral-3-3B-Instruct-2512-BF16"
+    },
+    {
+      "name": "Ministral 3 3B Reasoning 2512",
+      "params_b": 3.8,
+      "repo_id": "mistralai/Ministral-3-3B-Reasoning-2512"
     },
     {
       "name": "Phi 3 mini 128k",
@@ -470,11 +470,6 @@
       "name": "DeepSeek R1 Distill Qwen 32B",
       "params_b": 32.8,
       "repo_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B"
-    },
-    {
-      "name": "Qwen2.5 32B",
-      "params_b": 32.8,
-      "repo_id": "Qwen/Qwen2.5-32B-Instruct"
     },
     {
       "name": "Qwen2.5 Coder 32B",
